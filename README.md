@@ -14,7 +14,7 @@ Practical daily-life guidance for perimenopause and menopause, written by someon
 
 ## The problem
 
-Practical daily-life guidance for perimenopause and menopause, written by someone with lived or clinical credibility.
+Perimenopause is under-served and poorly explained. The barrier is not information design but lived or clinical credibility, which no production pipeline can supply.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
