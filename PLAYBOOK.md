@@ -9,7 +9,7 @@
 | **Price** | $7.99–$9.99 Kindle |
 | **Status** | **Do not build.** A real and underserved need, and the wrong author for it |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -43,7 +43,7 @@ The source itself flags the caveat honestly: Inkfluence AI notes it is **still h
 
 This book is bought on the reader's belief that the author **understands from the inside** — or is clinically qualified. This portfolio's founder is neither.
 
-The [selection rubric](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#4-selection-rubric--how-the-ranking-was-built) scores AI production leverage at **1 of 5** here — the lowest score in the entire table. That is not a judgment about the topic. It is a statement about where the value sits: in lived experience and clinical training, and in neither research synthesis nor document restructuring.
+The [selection rubric](README.md scores AI production leverage at **1 of 5** here — the lowest score in the entire table. That is not a judgment about the topic. It is a statement about where the value sits: in lived experience and clinical training, and in neither research synthesis nor document restructuring.
 
 ### 2.2 Health liability, in a population already poorly served
 
@@ -98,8 +98,8 @@ Together with [09](09-genz-personal-finance.md) and [10](10-gut-health-sleep-pro
 
 > **An AI production pipeline compresses research, structuring, verification and translation. It does not manufacture lived experience, clinical training, or the standing to be trusted with someone's health.**
 
-Where those are the scarce ingredient, the correct move is to **not build**, regardless of how large the gap is. The [selection rubric](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#4-selection-rubric--how-the-ranking-was-built) encodes this so the decision is made by the framework rather than re-argued each time a large number appears in a market report.
+Where those are the scarce ingredient, the correct move is to **not build**, regardless of how large the gap is. The [selection rubric](README.md encodes this so the decision is made by the framework rather than re-argued each time a large number appears in a market report.
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [10 — Gut Health & Sleep](10-gut-health-sleep-protocols.md) · [09 — Gen Z Finance](09-genz-personal-finance.md)*
+*Related: [Playbook README](README.md · [10 — Gut Health & Sleep](10-gut-health-sleep-protocols.md) · [09 — Gen Z Finance](09-genz-personal-finance.md)*
